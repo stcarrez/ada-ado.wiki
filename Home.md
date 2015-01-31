@@ -1,8 +1,8 @@
-The Ada Database Objects is an [http://en.wikipedia.org/wiki/Object-relational_mapping Object Relational Mapping] for the Ada05 programming language.  It allows to map database
+The Ada Database Objects is an [Object Relational Mapping](http://en.wikipedia.org/wiki/Object-relational_mapping) for the Ada05 programming language.  It allows to map database
 objects into Ada records and access databases content easily.
 
-The ORM uses an XML mapping file or a UML model, a code generator and a runtime library for the implementation.  It provides a database driver for [http://www.mysql.com/ MySQL]
-and [http://www.sqlite.org/ SQLite].
+The ORM uses an XML mapping file or a UML model, a code generator and a runtime library for the implementation.  It provides a database driver for [MySQL](http://www.mysql.com/)
+and [SQLite](http://www.sqlite.org/).
 
 # NEWS
 
@@ -21,9 +21,9 @@ Version 1.0 released on Apr 2014 is available http://download.vacs.fr/ada-ado/ad
 
 ## Tutorial
 
-  * [http://code.google.com/p/ada-ado/wiki/UsingADO Using ADO]
-  * [SimpleMappingExample Simple Mapping Example]
-  * [QueryMapping Query Mapping]
+  * [Using ADO](http://code.google.com/p/ada-ado/wiki/UsingAdo)
+  * [[SimpleMappingExample Simple Mapping Example]]
+  * [[QueryMapping Query Mapping]]
 
 ## Links
 
