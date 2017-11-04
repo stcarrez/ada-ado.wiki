@@ -1,13 +1,13 @@
-## Post Installation
+## Before Building
 
-To build ADO, you will need:
+Before building ADO, you will need:
 
 * [Ada Util](https://github.com/stcarrez/ada-util)
 * [XML/Ada](http://libre.adacore.com/libre/tools/xmlada/)
+* Either the MySQL or SQLite development headers installed.
 
-You should have installed either MySQL or SQLite before
-running the configure script.  For Windows, please read
-the file 'win32/README' that gives some installation hints.
+First get, build and install the [XML/Ada](http://libre.adacore.com/libre/tools/xmlada/)
+and then get, build and install the [Ada Util](https://github.com/stcarrez/ada-util).
 
 ### Database Driver Installation
 
