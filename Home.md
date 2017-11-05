@@ -1,14 +1,20 @@
 The Ada Database Objects is an [Object Relational Mapping](http://en.wikipedia.org/wiki/Object-relational_mapping) for the Ada05 programming language.  It allows to map database
 objects into Ada records and access databases content easily.
 
-The ORM uses an XML mapping file or a UML model, a code generator and a runtime library for the implementation.  It provides a database driver for [MySQL](http://www.mysql.com/)
-and [SQLite](http://www.sqlite.org/).
-
-![](images/ado-orm.png)
-
 | Installation   | Features     | Documentation   |Tutorial
 |----------------|--------------|-----------------|--------------
 |[[Installation]]|[[Features]]  |[[Documentation]]|[[Tutorial]]
+
+The ORM uses an XML mapping file or an UML model, a code generator and a runtime library for the implementation.  It provides a database driver for [MySQL](http://www.mysql.com/)
+and [SQLite](http://www.sqlite.org/).  The ORM helps your application by providing a mapping of your database
+tables directly in the target programming language: Ada05 in our case.  The development process is the following:
+
+  * You design your database model either using a UML tool or by writing an XML description,
+  * You generate the Ada05 mapping files by using the [Dynamo](https://github.com/stcarrez/dynamo) code generator,
+  * You generate the SQL database tables by using the same tool,
+  * You write your application on top of the generated code that gives you direct and simplified access to your database.
+
+![](images/ado-orm.png)
 
 ## NEWS
 
