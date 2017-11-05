@@ -4,6 +4,8 @@ objects into Ada records and access databases content easily.
 The ORM uses an XML mapping file or a UML model, a code generator and a runtime library for the implementation.  It provides a database driver for [MySQL](http://www.mysql.com/)
 and [SQLite](http://www.sqlite.org/).
 
+![](images/ado-orm.png)
+
 | Installation   | Features     | Documentation   |Tutorial
 |----------------|--------------|-----------------|--------------
 |[[Installation]]|[[Features]]  |[[Documentation]]|[[Tutorial]]
