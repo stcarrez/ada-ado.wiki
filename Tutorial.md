@@ -11,6 +11,8 @@ The ADO framework is composed of:
    * A core runtime,
    * A set of database drivers (MySQL, SQLite).
 
+The application is a simple user management database which has only one table.
+
 ## Defining the data model
 
 The first step is to design the data model.  For this we will write
@@ -107,6 +109,8 @@ which provides a read-write access to the database.
 
 In a typical MySQL Master/Slave replication, the `Master_Session` will refer
 to a connection to the MySQL master while the `Session` will refer to a slave.
+With an SQLite database, both sessions will in fact share the same SQLite internal
+connection.
 
 To load or save the user object in the database, we need a `Master_Session`  database connection:
 
@@ -215,7 +219,7 @@ are removed and replaced by the query result.
 
 ## Running SQL queries
 
-Sometimes it is necessary to execute SQL queries are be able to get the result without having it
+Sometimes it is necessary to execute SQL queries to be able to get the result without having it
 to be mapped to an Ada record.  For this, we are going to use the `ADO.Statements`
 
 ```

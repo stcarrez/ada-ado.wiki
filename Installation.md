@@ -6,12 +6,12 @@ This chapter explains how to build and install the library.
 
 Before building ADO, you will need:
 
-* [Ada Util](https://github.com/stcarrez/ada-util)
+* [Ada Utility Library](https://github.com/stcarrez/ada-util)
 * [XML/Ada](http://libre.adacore.com/libre/tools/xmlada/)
 * Either the MySQL or SQLite development headers installed.
 
 First get, build and install the [XML/Ada](http://libre.adacore.com/libre/tools/xmlada/)
-and then get, build and install the [Ada Util](https://github.com/stcarrez/ada-util).
+and then get, build and install the [Ada Utility Library](https://github.com/stcarrez/ada-util).
 
 ## Database Driver Installation
 
@@ -54,7 +54,7 @@ and you may use:
 
   * `--prefix=DIR` to control the installation directory,
   * `--with-mysql=PATH` to control the path where `mysql_config` is installed,
-  * `--with-ada-util=PATH` to control the installation path of Ada Util,
+  * `--with-ada-util=PATH` to control the installation path of [Ada Utility Library](https://github.com/stcarrez/ada-util),
   * `--help` to get a detailed list of supported options.
 
 In most cases you will configure with the following command:
