@@ -23,7 +23,7 @@ The XML query file uses the `query-mapping` root element.  It should
 define at most one `class` mapping and several `query` definitions.
 The `class` definition should come first before any `query` definition.
 
-```
+```Ada
 <query-mapping>
    <class>...</class>
    <query>...</query>
@@ -40,7 +40,7 @@ members directly.
 
 The following XML query mapping:
 
-```
+```Ada
 <query-mapping>
   <class name='Samples.Model.User_Info'>
     <property name="name" type="String">
@@ -55,7 +55,7 @@ The following XML query mapping:
 
 will generate the following Ada record:
 
-```
+```Ada
 package Samples.Model is
    type User_Info is record
      Name  : Unbounded_String;
@@ -73,7 +73,7 @@ will use that name to identify the SQL query to execute.  For each query,
 the file also describes the SQL query pattern that must be used for
 the query execution.
 
-```
+```Ada
 <query name='xxx' class='Samples.Model.User_Info'>
    <sql driver='mysql'>
      select u.name, u.email from user
